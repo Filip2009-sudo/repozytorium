@@ -1,3 +1,4 @@
 Hello git 
 Druga linia 
 Zmiana na branchu tst 
+KOnflikt 
